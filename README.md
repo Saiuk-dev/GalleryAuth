@@ -1,6 +1,6 @@
 # GalleryAuth — React Native Mobile Application
 
-A production-grade mobile application built with **React Native (Expo SDK 57)** and **TypeScript (Strict Mode)**. The application features a client-side authentication flow, profile management, and an image gallery dashboard powered by the public **Picsum Photos API**. this is a task based project
+A production-grade mobile application built with **React Native (Expo SDK 57)** and **TypeScript (Strict Mode)**. The application features a client-side authentication flow, profile management, and an image gallery dashboard powered by the public **Picsum Photos API**. this is a task based project . 
 
 ---
 
